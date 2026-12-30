@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { LocaleDocument } from "@/components/layout/LocaleDocument";
 import { getPageCopy, type Locale } from "@/content/site";
 
 export function generateStaticParams() {
@@ -38,6 +39,7 @@ export default async function LocaleLayout({
   const copy = getPageCopy(locale as Locale);
   return (
     <>
+      <LocaleDocument locale={locale as Locale} />
       <SiteHeader locale={locale as Locale} copy={copy} />
       <main id="main-content">{children}</main>
       <SiteFooter locale={locale as Locale} copy={copy} />

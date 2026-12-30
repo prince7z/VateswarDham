@@ -19,9 +19,6 @@ export function SiteFooter({ locale, copy }: { locale: Locale; copy: PageCopy })
           <h2>{locale === "hi" ? "संपर्क विवरण" : "Contact details"}</h2>
           <p>वातेश्वरधाम मंदिर — श्री हनुमान लला</p>
           <p>पिपरिया, जबलपुर, मध्यप्रदेश, भारत</p>
-          <p>[पूरी सत्यापित डाक पता]</p>
-          <p>[आधिकारिक फोन नंबर]</p>
-          <p>[आधिकारिक ईमेल]</p>
         </address>
       </div>
       <div className="container footer-bottom">
